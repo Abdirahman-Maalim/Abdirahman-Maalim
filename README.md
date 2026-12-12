@@ -14,7 +14,7 @@ DevOps work.
 
 ### Flagship: [job-radar](https://github.com/Abdirahman-Maalim/job-radar)
 
-Free job alerts for translators and interpreters in every language pair. People sign up with their
+Free live job alerts for translators and interpreters in every language pair. People sign up with their
 language pairs, and job-radar watches company careers pages, picks out the jobs that fit their
 languages, type of work, work mode and location, and emails them a digest.
 
