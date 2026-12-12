@@ -1,6 +1,6 @@
 ## Hi, I am Abdirahman 👋
 
-I Am a DevOps and Cloud Engineer. I came to infrastructure from cybersecurity, and I moved
+I am a DevOps and Cloud Engineer. I came to infrastructure from cybersecurity, and I moved
 into DevOps to build systems where less goes wrong in the first place. Security is part of my
 design from the start, not a checklist at the end.
 
