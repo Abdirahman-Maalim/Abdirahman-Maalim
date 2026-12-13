@@ -12,11 +12,17 @@ where the idea for my flagship project, job-radar, came from.
 Today I am working where AI meets infrastructure, building toward AI agents that can do real
 DevOps work.
 
-### Flagship: [job-radar](https://github.com/Abdirahman-Maalim/job-radar)
+### 🟢 Live product: [job-radar](https://github.com/Abdirahman-Maalim/job-radar)
 
-Free live job alerts for translators and interpreters in every language pair. People sign up with their
-language pairs, and job-radar watches company careers pages, picks out the jobs that fit their
-languages, type of work, work mode and location, and emails them a digest.
+**job-radar is a free, real-time job alert service for translators and interpreters, in every
+language pair.** Translators sign up with their languages, and job-radar watches hundreds of company
+careers pages around the clock. They get an email whenever a job fits their languages, type of
+work, work mode and location. No account and no password: every alert has a link to manage
+your settings. There's a free plan and a paid plan, paid by card or M-Pesa.
+
+I designed, built and run it end to end, from the code to the servers it runs on.
+
+**How it's built**
 
 - **Pipeline:** four Go services (scanner, matcher, notifier and API) around PostgreSQL. The scanner
   reads 12 careers systems (Greenhouse, Lever, Ashby, Workable, Workday, SmartRecruiters and more)
